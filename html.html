@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        p{
+            color: red;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: underline;
+            text-transform: uppercase;
+           
+        }   
+    </style>
+<body>
+<p>Color change backgroundColor</p>
+<input type="text" id="colorInput" placeholder="Enter a color">
+<button onclick="changeColor()">Change Color</button>
+
+<script>
+function changeColor() {
+    let color = document.getElementById("colorInput").value;
+
+    document.body.style.backgroundColor = color;
+
+    if (document.body.style.backgroundColor === "") {
+        alert("Invalid color name!");
+    }
+}
+</script>
+
+</body>
+</html>
